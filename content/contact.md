@@ -3,8 +3,6 @@ template = "page.html"
 title = "Contact"
 +++
 
-{% set teamslink = "https://teams.microsoft.com/l/team/19%3AISKhMuuOiKKqi8XmaE8lFof5ioQDiB_vM4HloXYRF5I1%40thread.tacv2/conversations?groupId=ed532da8-60f5-4a8f-9ed0-f74df64e1f22&tenantId=7005d458-45be-48ae-8140-d43da96dd17b" %}
-
 <div class="row g-4">
     <div class="col-12">
         <div class="card">
@@ -17,7 +15,7 @@ title = "Contact"
                         <a class="btn btn-primary bg-theme text-dark button w-100" href="mailto:lorinda.s.yam@nasa.gov" role="button">Email Lorinda</a>
                     </div>
                     <div class="col-6">
-                        <a class="btn btn-primary bg-theme text-dark button w-100" href="{{ teamslink }}" role="button">Microsoft Teams</a>
+                        <a class="btn btn-primary bg-theme text-dark button w-100" href="{{ config.extra.teams_link }}" role="button">Microsoft Teams</a>
                     </div>
                 </div>
             </div>
@@ -38,7 +36,7 @@ title = "Contact"
 | ---- | ------- | ----- |
 | President | Lorinda Yam | [Link](mailto:lorinda.s.yam@nasa.gov) |
 | Vice President | Samelys Rodriguez | [Link](mailto:samelys.s.rodriguez@nasa.gov) |
-| Treasurer | Samelys Rodrigues (Acting) | [Link](mailto:samelys.s.rodriguez@nasa.gov) |
+| Treasurer | Samelys Rodriguez (Acting) | [Link](mailto:samelys.s.rodriguez@nasa.gov) |
 | Secretary | Lorinda Yam (Acting) | [Link](mailto:lorinda.s.yam@nasa.gov) |
 | Web Master | Tyler Lee | [Link](https://lichess.org/@/tlee753) |
 | Inquiries / Recruitment | Lorinda Yam | [Link](mailto:lorinda.s.yam@nasa.gov) |

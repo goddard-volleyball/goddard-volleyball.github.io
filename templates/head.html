@@ -1,8 +1,7 @@
 <head>
     <meta charset="utf-8" />
-    <meta name="author" content="{{ config.author }}" />
     <meta name="description" content="{{ config.description }}" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>
         {% if page is defined and page.title %}
@@ -21,6 +20,5 @@
     <link rel="stylesheet" href="/bootstrap.min.css" />
     <link rel="stylesheet" href="/styles.css" />
 
-    <script src="/all.min.js"></script>
-    <script src="/bootstrap.bundle.min.js"></script>
+    <script defer src="/bootstrap.bundle.min.js"></script>
 </head>

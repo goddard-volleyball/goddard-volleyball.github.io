@@ -1,6 +1,6 @@
 {
-    "name": "Goddard Mixed Volleybal League",
-    "short_name": "GVML",
+    "name": "Goddard Mixed Volleyball League",
+    "short_name": "GMVL",
     "icons": [
         {
             "src": "/man/android-chrome-192x192.png",
@@ -8,12 +8,12 @@
             "type": "image/png"
         },
         {
-            "src": "/man/android-chrome-192x192.png",
+            "src": "/man/android-chrome-512x512.png",
             "sizes": "512x512",
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
+    "theme_color": "#80d0b0",
+    "background_color": "#000000",
     "display": "standalone"
 }

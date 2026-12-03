@@ -49,7 +49,7 @@ fn to_string(cell: &Data) -> String {
         Data::String(v) => v.to_string(),
         Data::DateTime(v) => {
             let dt = v.to_ymd_hms_milli();
-            format!("{}/{}/{}", dt.1, dt.2, dt.0)
+            format!("{:04}-{:02}-{:02}", dt.0, dt.1, dt.2)
         },
         _ => unreachable!("Cell could not be converted to string"),
     }
@@ -78,7 +78,8 @@ fn gen_standings() -> Result<(), Box<dyn Error>> {
 
     // update games behind
     for i in 1..8 {
-        rows[i].b = ((rows[0].w - rows[i].w) + (rows[i].l - rows[0].l)) as f32 / 2.0;
+        let (lead, team) = (&rows[0], &rows[i]);
+        rows[i].b = ((lead.w as i32 - team.w as i32) + (team.l as i32 - lead.l as i32)) as f32 / 2.0;
     }
 
     // output standings to csv

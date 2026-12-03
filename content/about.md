@@ -30,7 +30,7 @@ title = "About"
             <div class="card-body faq">
 
 **Are there requirements to join?**
-- Yes – the league asks that you have a basic understanding of volleyball (not backyard volleyball) and that you are not a danger to others on the court.  This means if you run all over the court and do not understand positions, this is the not league for you.  This is a significant safety risk and safety is our priority
+- Yes – the league asks that you have a basic understanding of volleyball (not backyard volleyball) and that you are not a danger to others on the court.  This means if you run all over the court and do not understand positions, this is not the league for you.  This is a significant safety risk and safety is our priority
 - Otherwise, if you are affiliated with NASA, you are eligible to play in the league.  Affiliated means civil servant, contractor, or affiliate.  Family members of qualified players are also eligible to play in the league.  Note that we will do our best to accommodate new players, but participation in the league may also be dependent on space availability
 
 **How many teams are there?**
